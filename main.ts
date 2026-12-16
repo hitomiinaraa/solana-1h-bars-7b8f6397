@@ -1,4 +1,5 @@
 // Tidepool Momentum — a regime-aware cross-sectional trend bot for hourly bars.
+// Patience is a position too; cash held on purpose still expresses a view.
 //
 // The harness greets us with a hello line, then sends one batch per bar; each
 // batch carries the freshest bar for every symbol plus the account after any
